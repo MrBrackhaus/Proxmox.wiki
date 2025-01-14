@@ -1,5 +1,7 @@
 # ***Einrichtung und Verwaltung einer sicheren Proxmox VE Testumgebung***
 
+![image](https://github.com/user-attachments/assets/55dd4006-8780-444b-99db-2b2bb0b05390)
+
 # **Vorwort**
 
 In der modernen IT-Landschaft sind Anforderungen wie **Agilität**, **Skalierbarkeit** und **Sicherheit** nicht mehr nur „nice to have“ – sie sind essenzielle Bausteine, um wettbewerbsfähig zu bleiben. Daten müssen schnell bereitgestellt, Services on demand erstellt und bei Bedarf wieder abgebaut werden können. Gleichzeitig steigen die Erwartungen hinsichtlich Performance und Ausfallsicherheit. Diese Trends zusammen haben der **Virtualisierung** einen enormen Schub verpasst.
