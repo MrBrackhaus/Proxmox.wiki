@@ -1,9 +1,3 @@
----
-author: "Michael Kurz, Fachinformatiker – Systemintegration" 
-date: "2025-01-14" 
-version: "2.1"
----
-
 # Einrichtung und Verwaltung einer sicheren Proxmox VE Testumgebung
 
 # **Kapitel 1 – Vorwort**
