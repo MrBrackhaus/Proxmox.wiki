@@ -13,7 +13,7 @@ In der modernen IT-Landschaft sind Anforderungen wie **Agilität**, **Skalierbar
 
 Dieses Fachbuch führt Sie Schritt für Schritt durch die Konzeption und den Aufbau einer **Testumgebung** auf Basis von Proxmox VE. Dabei legen wir hohen Wert auf **Sicherheit** und **Best Practices**, damit Sie nicht nur schnell, sondern auch **solide** eine leistungsfähige Umgebung auf die Beine stellen.
 
-## Zielgruppe
+## **Zielgruppe**
 
 * **Fachinformatiker\*innen für Systemintegration:**\
   Menschen mit grundlegenden IT-Infrastruktur-Kenntnissen, die sich tiefer in Virtualisierung und Cloud-nahe Themen einarbeiten wollen.
@@ -24,7 +24,7 @@ Dieses Fachbuch führt Sie Schritt für Schritt durch die Konzeption und den Auf
 
 Dabei ist klar: Der Sprung von einer reinen „Testumgebung“ hin zu **produktionsnahen Setups** (hochverfügbare Cluster, verschiedene Standorte etc.) ist fließend – Proxmox VE eignet sich durchaus für beides.
 
-## Gründe für Proxmox VE
+## **Gründe für Proxmox VE**
 
 1. **Vollständige Integration von KVM und LXC**
 
@@ -50,7 +50,7 @@ Dabei ist klar: Der Sprung von einer reinen „Testumgebung“ hin zu **produkti
 
 Gerade in einer **Testumgebung**, in der neue Dienste oder Betriebssysteme erprobt werden sollen, ist Proxmox VE dank seiner übersichtlichen GUI und den integrierten Snapshot-/Backup-Funktionen sehr angenehm zu administrieren.
 
-## Aufbau und Umfang dieses Fachbuchs
+## **Aufbau und Umfang dieses Fachbuchs**
 
 Wir gehen **deutlich über eine Kurzanleitung** hinaus, um Ihnen die wichtigsten Hintergrundinformationen zu liefern. Nach der Lektüre sollten Sie in der Lage sein:
 
@@ -65,7 +65,7 @@ Jedes Kapitel baut dabei **nicht zwingend** auf das vorherige auf, kann aber in 
 
 ***
 
-## Danksagung**
+## **Danksagung**
 
 Ein solches Werk entspringt meist dem **Engagement** und der **Expertise vieler Personen**, sei es in Forenbeiträgen, Blog-Artikeln oder direktem Austausch. Deshalb gebührt mein Dank:
 
