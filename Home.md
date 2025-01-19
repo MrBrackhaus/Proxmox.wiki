@@ -134,7 +134,7 @@ In vielen Anleitungen wird der Bereich „Voraussetzungen“ nur kurz abgehandel
 
 ### 1.1.2 Arbeitsspeicher (RAM)
 
-* **Minimum**: 16 GB RAM
+* **Minimum**: 8 GB RAM
 
 * **Empfehlung**: 32 GB oder mehr
 
@@ -253,7 +253,7 @@ Wer eine **saubere** Proxmox-Testumgebung haben will, kann bereits hier viel fal
 **Checkliste**:
 
 1. **CPU** mit VT-x/AMD-V, ausreichend Cores je nach VM-Anzahl.
-2. **RAM**: 16 GB Minimum, 32 GB+ empfohlen (ZFS = mehr RAM).
+2. **RAM**: 8 GB Minimum, 32 GB+ empfohlen (ZFS = mehr RAM).
 3. **Storage**: SSD/NVMe oder HDD + ZFS? RAID-Spiegel, ECC-RAM?
 4. **Netzwerk**: Mind. 1 Gbit/s, besser Bonding, VLAN-tauglicher Switch.
 5. **Software**: Aktuelles Proxmox VE ISO, Debian-Basiswissen, Repos (Community vs. Enterprise).
